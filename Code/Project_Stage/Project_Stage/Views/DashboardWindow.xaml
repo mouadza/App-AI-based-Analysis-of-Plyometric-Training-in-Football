@@ -1,0 +1,260 @@
+﻿<Window x:Class="Project_Stage.DashboardWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="AI Plyometric Analyzer"
+        Height="600" Width="900"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+    <Window.Background>
+        <ImageBrush ImageSource="/Assets/back.jpg"
+            Stretch="UniformToFill" />
+    </Window.Background>
+    <Window.Resources>
+        <!-- Fallbacks for Designer (same keys as App.xaml) -->
+        <SolidColorBrush x:Key="BarBgBrush" Color="#0F152B"/>
+        <SolidColorBrush x:Key="BarStrokeBrush" Color="#1E2748"/>
+        <SolidColorBrush x:Key="TextPrimaryBrush" Color="#E9EDFF"/>
+        <SolidColorBrush x:Key="TextSubtleBrush" Color="#B5BBDC"/>
+
+        <Style x:Key="TopbarSubtle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource TextSubtleBrush}"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+
+        <Style x:Key="TopbarButton" TargetType="Button">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background" Value="#2B355D"/>
+            <Setter Property="Padding" Value="10,6"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Height" Value="34"/>
+            <Setter Property="MinWidth" Value="104"/>
+            <Setter Property="HorizontalAlignment" Value="Right"/>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect BlurRadius="0" ShadowDepth="0" Opacity="0"/>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#3A4578"/>
+                    <Setter Property="Effect">
+                        <Setter.Value>
+                            <DropShadowEffect BlurRadius="12" ShadowDepth="0" Opacity="0.20" Color="#000000"/>
+                        </Setter.Value>
+                    </Setter>
+                </Trigger>
+                <Trigger Property="IsPressed" Value="True">
+                    <Setter Property="Background" Value="#25315A"/>
+                    <Setter Property="Opacity" Value="0.95"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+
+
+
+    <Grid>
+        <!-- Background (use local gradient or AppBackgroundBrush if you prefer) -->
+        <Rectangle Grid.RowSpan="2">
+            <Rectangle.Fill>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1" Opacity="0.75">
+                    <GradientStop Color="#0B0F1A" Offset="0"/>
+                    <GradientStop Color="#121833" Offset="0.45"/>
+                    <GradientStop Color="#161D3A" Offset="1"/>
+                </LinearGradientBrush>
+            </Rectangle.Fill>
+        </Rectangle>
+
+        <!-- Top App Bar -->
+        <Border Height="56"
+                VerticalAlignment="Top"
+                Background="{StaticResource BarBgBrush}"
+                BorderBrush="{StaticResource BarStrokeBrush}"
+                BorderThickness="0,0,0,1">
+            <Grid Margin="16,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Left: Title -->
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <Border Width="8" Height="24" Background="#4C7DF9" CornerRadius="2" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                    <TextBlock Text="AI Plyometric Analyzer"
+                               Foreground="{StaticResource TextPrimaryBrush}"
+                               FontSize="16" FontWeight="SemiBold"
+                               VerticalAlignment="Center"/>
+                    <TextBlock Text="• Dashboard"
+                               Style="{StaticResource TopbarSubtle}" Margin="6,0,0,0"/>
+                </StackPanel>
+
+                <!-- Right: Coach chip -->
+                <Border Grid.Column="1" Background="#1B2342" CornerRadius="14" Padding="8,4" VerticalAlignment="Center" Margin="0,0,10,0">
+                    <StackPanel Orientation="Horizontal">
+                        <Border Width="24" Height="24" CornerRadius="12" Background="#3F5BD7" />
+                        <TextBlock x:Name="CoachNameText"
+                                   Foreground="{StaticResource TextPrimaryBrush}"
+                                   FontWeight="SemiBold"
+                                   FontSize="13"
+                                   VerticalAlignment="Center" Margin="8,0,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <Button Grid.Column="2"
+                        Content="Logout"
+                        Click="Logout_Click"
+                        Style="{StaticResource TopbarButton}"
+                        VerticalAlignment="Center"/>
+            </Grid>
+        </Border>
+
+        <!-- Center card -->
+        <Border CornerRadius="22"
+                Padding="26"
+                Width="720"
+                Background="Transparent"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Margin="0,16,0,0">
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="18" ShadowDepth="0" Opacity="0.25" Color="Black"/>
+            </Border.Effect>
+
+            <StackPanel>
+                <TextBlock Text="Choose a module"
+                           FontSize="22" FontWeight="Bold" Foreground="#F2F5FF"
+                           HorizontalAlignment="Center" Margin="0,0,0,6"/>
+                <TextBlock Text="Pick what you want to work on"
+                           FontSize="13" Foreground="#B5BBDC"
+                           HorizontalAlignment="Center" Margin="0,0,0,18"/>
+
+                <UniformGrid Columns="2" Rows="2">
+                    <!-- Lateral Bounds -->
+                    <Button Click="Lateral_Bounds_Click" Style="{StaticResource TileButton}">
+                        <Grid>
+                            <Border CornerRadius="16">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                        <GradientStop Color="#3AA6FF" Offset="0"/>
+                                        <GradientStop Color="#1565C0" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                                <Border.Effect>
+                                    <DropShadowEffect BlurRadius="14" ShadowDepth="0" Opacity="0.20" Color="Black"/>
+                                </Border.Effect>
+
+                                <Grid Margin="16">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="*"/>
+                                    </Grid.RowDefinitions>
+
+                                    <Border Style="{StaticResource IconDot}"/>
+                                    <StackPanel Grid.Row="1" Margin="0,8,0,0">
+                                        <TextBlock Text="Lateral Bounds" Style="{StaticResource TileTitle}"/>
+                                       
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+                        </Grid>
+                    </Button>
+
+                    <!-- Squat Jumps -->
+                    <Button Click="SquatJumpExercise_Click" Style="{StaticResource TileButton}">
+                        <Grid>
+                            <Border CornerRadius="16">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                        <GradientStop Color="#FFA74D" Offset="0"/>
+                                        <GradientStop Color="#E65100" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                                <Border.Effect>
+                                    <DropShadowEffect BlurRadius="14" ShadowDepth="0" Opacity="0.20" Color="Black"/>
+                                </Border.Effect>
+
+                                <Grid Margin="16">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="*"/>
+                                    </Grid.RowDefinitions>
+
+                                    <Border Style="{StaticResource IconDot}" Background="#6E3A14"/>
+                                    <StackPanel Grid.Row="1" Margin="0,8,0,0">
+                                        <TextBlock Text="Squat Jumps" Style="{StaticResource TileTitle}"/>
+
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+                        </Grid>
+                    </Button>
+
+                    <!-- Manage Players -->
+                    <Button Click="ManagePlayers_Click" Style="{StaticResource TileButton}">
+                        <Grid>
+                            <Border CornerRadius="16">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                        <GradientStop Color="#2ED573" Offset="0"/>
+                                        <GradientStop Color="#16A085" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                                <Border.Effect>
+                                    <DropShadowEffect BlurRadius="14" ShadowDepth="0" Opacity="0.20" Color="Black"/>
+                                </Border.Effect>
+
+                                <Grid Margin="16">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="*"/>
+                                    </Grid.RowDefinitions>
+
+                                    <Border Style="{StaticResource IconDot}" Background="#0F5C4F"/>
+                                    <StackPanel Grid.Row="1" Margin="0,8,0,0">
+                                        <TextBlock Text="Manage Players" Style="{StaticResource TileTitle}"/>
+                                       
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+                        </Grid>
+                    </Button>
+
+                    <!-- Reports (disabled) -->
+                    <!-- Reports / History -->
+                    <Button Click="Reports_Click" Style="{StaticResource TileButton}">
+                        <Grid>
+                            <Border CornerRadius="16">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                        <GradientStop Color="#3C4466" Offset="0"/>
+                                        <GradientStop Color="#2A314E" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                                <Border.Effect>
+                                    <DropShadowEffect BlurRadius="14" ShadowDepth="0" Opacity="0.20" Color="Black"/>
+                                </Border.Effect>
+
+                                <Grid Margin="16">
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="*"/>
+                                    </Grid.RowDefinitions>
+
+                                    <Border Style="{StaticResource IconDot}" Background="#303A5C"/>
+                                    <StackPanel Grid.Row="1" Margin="0,8,0,0">
+                                        <TextBlock Text="Reports / History" Style="{StaticResource TileTitle}"/>
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+                        </Grid>
+                    </Button>
+
+                </UniformGrid>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

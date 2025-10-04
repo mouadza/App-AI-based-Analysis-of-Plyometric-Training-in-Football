@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<UseWPF>true</UseWPF>
+	</PropertyGroup>
+	
+
+	<ItemGroup>
+		<PackageReference Include="LiveCharts.Wpf" Version="0.9.8" />
+		<PackageReference Include="OpenCvSharp4" Version="4.9.0.20240224" />
+		<PackageReference Include="OpenCvSharp4.Windows" Version="4.9.0.20240224" />
+		<PackageReference Include="OpenCvSharp4.Extensions" Version="4.9.0.20240224" />
+	</ItemGroup>
+
+</Project>

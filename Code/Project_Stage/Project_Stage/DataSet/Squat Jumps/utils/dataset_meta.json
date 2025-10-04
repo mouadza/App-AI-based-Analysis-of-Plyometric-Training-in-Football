@@ -1,0 +1,47 @@
+{
+  "class_names": {
+    "0": "No Jump",
+    "1": "Squat",
+    "2": "Jump"
+  },
+  "win": 24,
+  "stride": 3,
+  "min_vis": 0.35,
+  "val_split": 0.2,
+  "per_file_stats": [
+    [
+      "video1_lower_body.json",
+      {
+        "0": 5,
+        "1": 32,
+        "2": 102
+      }
+    ],
+    [
+      "video2_lower_body.json",
+      {
+        "1": 3,
+        "2": 91
+      }
+    ],
+    [
+      "video3_lower_body.json",
+      {
+        "0": 3,
+        "1": 23,
+        "2": 44
+      }
+    ],
+    [
+      "video4_lower_body.json",
+      {
+        "0": 2,
+        "1": 8,
+        "2": 62
+      }
+    ]
+  ],
+  "feature_dims": 160,
+  "features_note": "pooled(mean,std,range,last) + pooled on FD of [angles,hip_y,knee_y,ankL,ankR,stance]",
+  "label_rule": "priority Jump>Squat>No Jump"
+}

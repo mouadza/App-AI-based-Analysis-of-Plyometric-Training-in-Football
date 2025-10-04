@@ -1,0 +1,12 @@
+{
+  "video": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\DataSet\\Squat Jumps\\valid\\vid1.mp4",
+  "fps": 15.0,
+  "width": 426,
+  "height": 240,
+  "total_frames": 445,
+  "classes": {
+    "0": "No Jump",
+    "1": "Squat",
+    "2": "Jump"
+  }
+}

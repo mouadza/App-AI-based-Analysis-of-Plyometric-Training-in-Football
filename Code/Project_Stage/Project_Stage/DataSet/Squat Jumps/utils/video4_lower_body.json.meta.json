@@ -1,0 +1,16 @@
+{
+  "source": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\DataSet\\Squat Jumps\\valid\\vid4.mp4",
+  "width": 608,
+  "height": 1080,
+  "fps": 30.0,
+  "total_frames": 241,
+  "kept_frames": 238,
+  "mediapipe": {
+    "model_complexity": 0,
+    "min_detection_confidence": 0.5,
+    "min_tracking_confidence": 0.5
+  },
+  "visibility_threshold": 0.35,
+  "save_normalized": true,
+  "save_world": true
+}

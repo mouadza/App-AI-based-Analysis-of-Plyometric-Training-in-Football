@@ -1,0 +1,16 @@
+{
+  "input_dim": 20,
+  "classes": {
+    "0": "No Jump",
+    "1": "Squat",
+    "2": "Jump"
+  },
+  "scaler": "StandardScaler(mean_, scale_ arrays saved)",
+  "train_samples": 954,
+  "val_samples": 149,
+  "used_balanced_train": true,
+  "auto_threshold_sweep": true,
+  "best_threshold": 0.5,
+  "best_objective": "macro_f1",
+  "best_objective_score": 1.0
+}

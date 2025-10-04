@@ -1,0 +1,606 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\ai plyometric analyser.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\ai plyometric analyser.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\squatjumpwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\squatjumpwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\lateral_bounds.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\lateral_bounds.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\pythonscripts\\jumpanalyzer.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\pythonscripts\\jumpanalyzer.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\pythonscripts\\squat_jump_tracker.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\pythonscripts\\squat_jump_tracker.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\pythonscripts\\lateral_bounds_stream.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\pythonscripts\\lateral_bounds_stream.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\lateral_bounds.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\lateral_bounds.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\dashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\dashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\feedbackpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\feedbackpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\squatjumpwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\squatjumpwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\project_stage.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\project_stage.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\feedbackpopup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\feedbackpopup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\dashboardwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\dashboardwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\playerpickerdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\playerpickerdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\playerpickerdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\playerpickerdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\playerhistorywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\playerhistorywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\playereditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\playereditdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\playerhistorywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\playerhistorywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\manageplayerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\manageplayerswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\playereditdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\playereditdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\signupwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\signupwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\dataset\\trainingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\dataset\\trainingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\models\\sessionsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\models\\sessionsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\models\\rep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\models\\rep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\views\\manageplayerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\views\\manageplayerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\assets\\back.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\assets\\back.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\models\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\models\\coach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\services\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\ai_plyometric_analyzer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\ai_plyometric_analyzer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\migrations\\20250827130749_initial-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\migrations\\20250827130749_initial-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|c:\\users\\hp\\desktop\\projet stage uxvcenter\\ai-based-analysis-of-plyometric-training-in-football\\code\\project_stage\\project_stage\\migrations\\20250828130659_updaterep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08F7FE84-D285-4C71-8A31-2DAB2BF20D94}|Project_Stage\\Project_Stage.csproj|solutionrelative:project_stage\\migrations\\20250828130659_updaterep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 148,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AI Plyometric Analyser.ico - Icon [128x128, 32 bit, BMP]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\AI Plyometric Analyser.ico",
+              "RelativeDocumentMoniker": "Project_Stage\\AI Plyometric Analyser.ico",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\AI Plyometric Analyser.ico - Icon [128x128, 32 bit, BMP]",
+              "RelativeToolTip": "Project_Stage\\AI Plyometric Analyser.ico - Icon [128x128, 32 bit, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2025-09-18T17:49:50.249Z",
+              "EditorCaption": " - Icon [128x128, 32 bit, BMP]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JumpAnalyzer.py",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\PythonScripts\\JumpAnalyzer.py",
+              "RelativeDocumentMoniker": "Project_Stage\\PythonScripts\\JumpAnalyzer.py",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\PythonScripts\\JumpAnalyzer.py",
+              "RelativeToolTip": "Project_Stage\\PythonScripts\\JumpAnalyzer.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-05T21:49:40.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FeedbackPopup.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\FeedbackPopup.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\FeedbackPopup.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\FeedbackPopup.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\Views\\FeedbackPopup.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T21:38:49.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FeedbackPopup.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\FeedbackPopup.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\FeedbackPopup.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\FeedbackPopup.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\FeedbackPopup.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-04T21:37:23.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "squat_jump_tracker.py",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\PythonScripts\\squat_jump_tracker.py",
+              "RelativeDocumentMoniker": "Project_Stage\\PythonScripts\\squat_jump_tracker.py",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\PythonScripts\\squat_jump_tracker.py",
+              "RelativeToolTip": "Project_Stage\\PythonScripts\\squat_jump_tracker.py",
+              "ViewState": "AgIAAFABAAAAAAAAAAAAAKoCAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-08-28T23:18:50.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PlayerHistoryWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerHistoryWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\PlayerHistoryWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerHistoryWindow.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\Views\\PlayerHistoryWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T14:41:41.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PlayerHistoryWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerHistoryWindow.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\PlayerHistoryWindow.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerHistoryWindow.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\PlayerHistoryWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-28T14:40:47.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SquatJumpWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\SquatJumpWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\SquatJumpWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\SquatJumpWindow.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\Views\\SquatJumpWindow.xaml.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAuwO4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T13:14:15.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20250828130659_UpdateRep.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Migrations\\20250828130659_UpdateRep.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Migrations\\20250828130659_UpdateRep.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Migrations\\20250828130659_UpdateRep.cs",
+              "RelativeToolTip": "Project_Stage\\Migrations\\20250828130659_UpdateRep.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T13:07:00.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Rep.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\Rep.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Models\\Rep.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\Rep.cs",
+              "RelativeToolTip": "Project_Stage\\Models\\Rep.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T13:04:53.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "lateral_bounds_stream.py",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\PythonScripts\\lateral_bounds_stream.py",
+              "RelativeDocumentMoniker": "Project_Stage\\PythonScripts\\lateral_bounds_stream.py",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\PythonScripts\\lateral_bounds_stream.py",
+              "RelativeToolTip": "Project_Stage\\PythonScripts\\lateral_bounds_stream.py",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAAIkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-08-28T10:48:53.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PlayerPickerDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerPickerDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\PlayerPickerDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerPickerDialog.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\Views\\PlayerPickerDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T10:40:21.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PlayerPickerDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerPickerDialog.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\PlayerPickerDialog.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerPickerDialog.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\PlayerPickerDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-28T10:39:03.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SessionSummary.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\SessionSummary.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Models\\SessionSummary.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\SessionSummary.cs",
+              "RelativeToolTip": "Project_Stage\\Models\\SessionSummary.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T10:27:55.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Models\\Session.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\Session.cs",
+              "RelativeToolTip": "Project_Stage\\Models\\Session.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T10:21:22.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lateral_Bounds.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\Lateral_Bounds.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\Lateral_Bounds.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\Lateral_Bounds.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\Views\\Lateral_Bounds.xaml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T15:21:58.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SquatJumpWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\SquatJumpWindow.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\SquatJumpWindow.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\SquatJumpWindow.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\SquatJumpWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-27T15:19:09.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "back.jpg - Bitmap [720x360, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\assets\\back.jpg",
+              "RelativeDocumentMoniker": "Project_Stage\\assets\\back.jpg",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\assets\\back.jpg - Bitmap [720x360, 24 bit, JPG]",
+              "RelativeToolTip": "Project_Stage\\assets\\back.jpg - Bitmap [720x360, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-27T14:18:38.804Z",
+              "EditorCaption": " - Bitmap [720x360, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\App.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\App.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:37:39.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-27T13:34:47.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SignUpWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\SignUpWindow.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\SignUpWindow.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\SignUpWindow.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\SignUpWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-27T13:33:37.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20250827130749_Initial-Migration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Migrations\\20250827130749_Initial-Migration.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Migrations\\20250827130749_Initial-Migration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Migrations\\20250827130749_Initial-Migration.cs",
+              "RelativeToolTip": "Project_Stage\\Migrations\\20250827130749_Initial-Migration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:07:49.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Coach.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\Coach.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Models\\Coach.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\Coach.cs",
+              "RelativeToolTip": "Project_Stage\\Models\\Coach.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:06:38.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PlayerEditDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerEditDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\PlayerEditDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerEditDialog.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\Views\\PlayerEditDialog.xaml.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAQwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:44:47.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PlayerEditDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerEditDialog.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\PlayerEditDialog.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\PlayerEditDialog.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\PlayerEditDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-27T12:44:20.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TrainingContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\DataSet\\TrainingContext.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\DataSet\\TrainingContext.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\DataSet\\TrainingContext.cs",
+              "RelativeToolTip": "Project_Stage\\DataSet\\TrainingContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:42:44.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Services\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Services\\Auth\\AuthService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Services\\Auth\\AuthService.cs",
+              "RelativeToolTip": "Project_Stage\\Services\\Auth\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:41:51.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAcwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:40:42.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ManagePlayersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\ManagePlayersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\ManagePlayersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\ManagePlayersWindow.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\Views\\ManagePlayersWindow.xaml.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAmwJwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:40:19.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ManagePlayersWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\ManagePlayersWindow.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\ManagePlayersWindow.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\ManagePlayersWindow.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\ManagePlayersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-27T12:39:52.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\Player.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Models\\Player.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Models\\Player.cs",
+              "RelativeToolTip": "Project_Stage\\Models\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:37:03.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DashboardWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\DashboardWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\DashboardWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\DashboardWindow.xaml.cs",
+              "RelativeToolTip": "Project_Stage\\Views\\DashboardWindow.xaml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwDIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:18:43.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Lateral_Bounds.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\Lateral_Bounds.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\Lateral_Bounds.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\Lateral_Bounds.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\Lateral_Bounds.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-27T11:57:11.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Project_Stage.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Project_Stage.csproj",
+              "RelativeDocumentMoniker": "Project_Stage\\Project_Stage.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Project_Stage.csproj",
+              "RelativeToolTip": "Project_Stage\\Project_Stage.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-27T11:30:59.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\App.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\App.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\App.xaml",
+              "RelativeToolTip": "Project_Stage\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-27T11:55:21.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DashboardWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\DashboardWindow.xaml",
+              "RelativeDocumentMoniker": "Project_Stage\\Views\\DashboardWindow.xaml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\Views\\DashboardWindow.xaml",
+              "RelativeToolTip": "Project_Stage\\Views\\DashboardWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-27T11:32:27.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AI_Plyometric_Analyzer.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\AI_Plyometric_Analyzer.csproj",
+              "RelativeDocumentMoniker": "Project_Stage\\AI_Plyometric_Analyzer.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Projet Stage UXVCenter\\AI-based-Analysis-of-Plyometric-Training-in-Football\\Code\\Project_Stage\\Project_Stage\\AI_Plyometric_Analyzer.csproj",
+              "RelativeToolTip": "Project_Stage\\AI_Plyometric_Analyzer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-22T15:56:57.513Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

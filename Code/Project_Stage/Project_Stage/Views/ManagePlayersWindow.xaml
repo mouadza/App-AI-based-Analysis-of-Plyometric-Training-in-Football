@@ -1,0 +1,258 @@
+﻿<Window x:Class="Project_Stage.Views.ManagePlayersWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Manage Players"
+        Height="640" Width="980"
+        WindowStartupLocation="CenterScreen">
+
+    <!-- Background image on the window -->
+    <Window.Background>
+        <ImageBrush ImageSource="/Assets/back.jpg" Stretch="UniformToFill"/>
+    </Window.Background>
+
+    <Window.Resources>
+        <!-- Palette with transparency (AA = ~66%, CC = ~80%) -->
+        <SolidColorBrush x:Key="BarBgBrush"        Color="#CC0F152B"/>
+        <SolidColorBrush x:Key="BarStrokeBrush"    Color="#33FFFFFF"/>
+        <SolidColorBrush x:Key="CardBgBrush"       Color="#80141A31"/>
+        <SolidColorBrush x:Key="TextPrimaryBrush"  Color="#E9EDFF"/>
+        <SolidColorBrush x:Key="TextSubtleBrush"   Color="#B5BBDC"/>
+        <SolidColorBrush x:Key="GridLineBrush"     Color="#33E9EDFF"/>
+
+        <!-- Button styles -->
+        <Style x:Key="TopbarButton" TargetType="Button">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background" Value="#992B355D"/>
+            <!-- translucent indigo -->
+            <Setter Property="Padding" Value="10,6"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Height" Value="34"/>
+            <Setter Property="Margin" Value="8,0,0,0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="bd" CornerRadius="10" Background="{TemplateBinding Background}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="bd" Property="Opacity" Value="0.95"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="bd" Property="Opacity" Value="0.88"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="bd" Property="Opacity" Value="0.55"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Base button -->
+        <Style x:Key="BaseBtn" TargetType="Button">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="10,6"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Height" Value="34"/>
+            <Setter Property="Width" Value="80"/>
+            <Setter Property="Margin" Value="4,0,0,0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="bd" CornerRadius="16" Background="{TemplateBinding Background}">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="bd" Property="Opacity" Value="0.9"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="bd" Property="Opacity" Value="0.8"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Specific colors -->
+        <Style x:Key="AddBtn" TargetType="Button" BasedOn="{StaticResource BaseBtn}">
+            <Setter Property="Background" Value="#1976D2"/>
+            <!-- Blue -->
+        </Style>
+
+        <Style x:Key="EditBtn" TargetType="Button" BasedOn="{StaticResource BaseBtn}">
+            <Setter Property="Background" Value="#2E7D32"/>
+            <!-- Green -->
+        </Style>
+
+        <Style x:Key="DeleteBtn" TargetType="Button" BasedOn="{StaticResource BaseBtn}">
+            <Setter Property="Background" Value="#C62828"/>
+            <!-- Red -->
+        </Style>
+
+        <Style x:Key="CloseBtn" TargetType="Button" BasedOn="{StaticResource BaseBtn}">
+            <Setter Property="Background" Value="#444"/>
+            <!-- Neutral -->
+        </Style>
+
+
+        <!-- Search input (semi-transparent) -->
+        <Style TargetType="TextBox">
+            <Setter Property="Foreground" Value="#E9EDFF"/>
+            <Setter Property="Background" Value="#661A2242"/>
+            <Setter Property="BorderBrush" Value="#55FFFFFF"/>
+            <Setter Property="BorderThickness" Value="1"/>
+        </Style>
+
+        <!-- DataGrid theme: translucent card + light text -->
+        <Style TargetType="DataGrid">
+            <Setter Property="RowHeaderWidth" Value="0"/>
+            <Setter Property="HeadersVisibility" Value="Column"/>
+            <Setter Property="GridLinesVisibility" Value="Horizontal"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#E9EDFF"/>
+            <Setter Property="BorderBrush" Value="#33FFFFFF"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="RowBackground" Value="#3318203B"/>
+            <Setter Property="AlternatingRowBackground" Value="#22131A33"/>
+            <Setter Property="HorizontalGridLinesBrush" Value="{StaticResource GridLineBrush}"/>
+            <Setter Property="VerticalGridLinesBrush" Value="{StaticResource GridLineBrush}"/>
+            <Setter Property="CanUserAddRows" Value="False"/>
+            <Setter Property="CanUserDeleteRows" Value="False"/>
+            <Setter Property="AutoGenerateColumns" Value="False"/>
+        </Style>
+
+        <!-- Column header + cells -->
+        <Style x:Key="GridHeaderStyle" TargetType="DataGridColumnHeader">
+            <Setter Property="Foreground" Value="#E9EDFF"/>
+            <Setter Property="Background" Value="#334C7DF9"/>
+            <Setter Property="BorderBrush" Value="#22FFFFFF"/>
+            <Setter Property="BorderThickness" Value="0,0,0,1"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Padding" Value="8,6"/>
+        </Style>
+
+        <Style x:Key="GridCellStyle" TargetType="DataGridCell">
+            <Setter Property="Foreground" Value="#E9EDFF"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderBrush" Value="#22FFFFFF"/>
+            <Setter Property="BorderThickness" Value="0,0,0,1"/>
+        </Style>
+
+        <!-- Row selection: soft blue highlight -->
+        <Style TargetType="DataGridRow">
+            <Setter Property="SnapsToDevicePixels" Value="True"/>
+            <Setter Property="Background" Value="{x:Null}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type DataGridRow}">
+                        <Border x:Name="DGR_Border" Background="{TemplateBinding Background}">
+                            <!-- Only the cells; no details presenter -->
+                            <DataGridCellsPresenter/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="DGR_Border" Property="Background" Value="#334C7DF9"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="DGR_Border" Property="Background" Value="#224C7DF9"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+    </Window.Resources>
+
+    <Grid>
+        <!-- Layout rows -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="56"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Optional subtle dark overlay for readability (tweak Opacity as you like) -->
+        <Rectangle Grid.RowSpan="2" Fill="#550B0F1A"/>
+
+        <!-- Top App Bar -->
+        <Border Grid.Row="0"
+                Background="{StaticResource BarBgBrush}"
+                BorderBrush="{StaticResource BarStrokeBrush}"
+                BorderThickness="0,0,0,1">
+            <Grid Margin="16,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <Border Width="8" Height="24" Background="#4C7DF9" CornerRadius="2" Margin="0,0,8,0"/>
+                    <TextBlock Text="Manage Players"
+                               Foreground="{StaticResource TextPrimaryBrush}"
+                               FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button Content="Add"    Click="Add_Click"    Style="{StaticResource AddBtn}" />
+                    <Button Content="Edit"   Click="Edit_Click"   Style="{StaticResource EditBtn}" />
+                    <Button Content="Delete" Click="Delete_Click" Style="{StaticResource DeleteBtn}" />
+                    <Button Content="Close"  Click="Close_Click"  Style="{StaticResource CloseBtn}" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Content -->
+        <Grid Grid.Row="1" Margin="16">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Search -->
+            <TextBox x:Name="SearchBox"
+                     Grid.Row="0"
+                     Width="260" Height="34" Padding="10,4"
+                     VerticalAlignment="Top"
+                     ToolTip="Search by Username, Full Name, or Position"
+                     TextChanged="SearchBox_TextChanged"/>
+
+            <!-- Table (translucent card) -->
+            <Border Grid.Row="1" CornerRadius="14" Background="{StaticResource CardBgBrush}"
+                    Padding="8" Margin="0,12,0,0">
+                <DataGrid x:Name="GridPlayers"
+          ItemsSource="{Binding}" IsReadOnly="True"
+          ColumnHeaderStyle="{StaticResource GridHeaderStyle}"
+          CellStyle="{StaticResource GridCellStyle}"
+          SelectionMode="Single"
+          MouseDoubleClick="GridPlayers_MouseDoubleClick"
+          RowDetailsVisibilityMode="Collapsed"
+          RowDetailsTemplate="{x:Null}">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ID"        Binding="{Binding PlayerId}" Width="60"/>
+                        <DataGridTextColumn Header="Username"  Binding="{Binding Username}" Width="*"/>
+                        <DataGridTextColumn Header="Full Name" Binding="{Binding FullName}" Width="1.2*"/>
+                        <DataGridTextColumn Header="Position"  Binding="{Binding Position}" Width="*"/>
+                        <DataGridTextColumn Header="Birth Date" Binding="{Binding BirthDate, StringFormat=\{0:yyyy-MM-dd\}}" Width="120"/>
+
+                        <!-- ✅ FIXED: Coach.FullName instead of whole object -->
+                        <DataGridTextColumn Header="Coach" Binding="{Binding Coach.FullName}" Width="1.2*"/>
+
+                        <DataGridTextColumn Header="Sessions" Binding="{Binding Sessions.Count}" Width="90"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Border>
+
+            <!-- Status -->
+            <TextBlock x:Name="StatusText"
+                       Grid.Row="2" Margin="4,12,4,0"
+                       Foreground="{StaticResource TextSubtleBrush}" />
+        </Grid>
+    </Grid>
+</Window>
